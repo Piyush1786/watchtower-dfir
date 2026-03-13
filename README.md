@@ -39,7 +39,7 @@ dfir_platform/
 │   └── velociraptor/importer.py  # Velociraptor JSON exports
 │
 ├── detectors/                    # Threat detection engines
-│   ├── sigma/engine.py           # Sigma rules (20 built-in + dynamic load)
+│   ├── sigma/engine.py           # Sigma rules (900+ built-in + dynamic load)
 │   ├── lolbins/detector.py       # 13 LOLBin signatures
 │   ├── ransomware/detector.py    # Shadow deletion, mass encryption
 │   ├── lateral_movement/         # PtH, PsExec, WMI, RDP, SMB
@@ -114,7 +114,7 @@ python main.py demo --output ./output/
 
 | Module                | Detects                                              | MITRE ATT&CK         |
 |-----------------------|------------------------------------------------------|----------------------|
-| **Sigma Engine**      | 20 built-in rules + dynamic YAML load                | Multiple             |
+| **Sigma Engine**      | 900+ built-in rules + dynamic YAML load                | Multiple             |
 | **LOLBins**           | certutil, mshta, regsvr32, bitsadmin, powershell...  | T1218, T1197, T1059  |
 | **Ransomware**        | Shadow deletion, known ransomware procs, mass writes | T1490, T1486         |
 | **Lateral Movement**  | PtH, PsExec, WMI subscriptions, RDP, SMB admin$     | T1550, T1021, T1047  |
